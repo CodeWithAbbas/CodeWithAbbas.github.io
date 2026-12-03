@@ -57,7 +57,7 @@ graduating as a gold medalist.
     <div class="fit-row" id="fpga-rtl">
       <h3><a href="#fpga-rtl">FPGA and RTL design</a></h3>
       <div><p><b>Two years as Lead FPGA Engineer</b>: AXI, DMA, and PS/PL data paths on Zynq, and a migration to Stratix 10 SoC. First author of a journal paper on trading datapaths, with a MACD design <b>30x faster</b> than software.</p>
-      <p class="fit-links"><a href="/projects/3_hft/">Project</a> &middot; <a href="https://doi.org/10.1016/j.aej.2024.03.064">Paper</a> &middot; <a href="https://github.com/CodeWithAbbas/FYP_project">Code</a></p></div>
+      <p class="fit-links"><a href="/projects/3_hft/">Project</a> &middot; <a href="https://doi.org/10.1016/j.aej.2024.03.064">Paper</a></p></div>
     </div>
     <div class="fit-row" id="validation">
       <h3><a href="#validation">Validation and bring-up</a></h3>

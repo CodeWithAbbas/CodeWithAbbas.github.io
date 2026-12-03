@@ -48,6 +48,4 @@ divider reformulation, critical-path optimization, and the PS-vs-PL comparison.
 **Tools** — VHDL, Vivado, ModelSim, MATLAB reference models, C on the ARM core
 for the software baseline.
 
-**Links** — [paper (Alexandria Engineering Journal, 2024)](https://doi.org/10.1016/j.aej.2024.03.064) ·
-[code: FYP_project](https://github.com/CodeWithAbbas/FYP_project) ·
-[diagrams and docs: Academic-Work](https://github.com/CodeWithAbbas/Academic-Work)
+**Links** — [paper (Alexandria Engineering Journal, 2024)](https://doi.org/10.1016/j.aej.2024.03.064)
