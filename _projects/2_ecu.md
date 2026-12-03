@@ -19,8 +19,8 @@ an instrument on a bench.
 **Separating signature from artifact**
 
 A fingerprint that is really an artifact of the measuring equipment is worthless.
-Cross-validated **three ADCs against three probes in every combination**.
-Accuracy held at **100%**.
+Signals were captured through **nine measuring chains**, three ADC boards by three probes.
+Accuracy stayed at **99.5% or higher from 40 MSPS up** across four board and probe swap tests.
 
 **My role** — RTL and IP design for the capture path (ADC interface, AXI-Stream
 DMA into DDR), Vivado integration, and the cross-validation study. Second author
