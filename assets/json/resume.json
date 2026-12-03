@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Abbas Ali",
-    "label": "PhD Candidate, Electrical and Computer Engineering",
+    "label": "FPGA and RTL Engineer, PhD Candidate in Electrical and Computer Engineering",
     "image": "",
     "email": "mrabbas@umich.edu",
     "url": "https://codewithabbas.github.io",
-    "summary": "Lead FPGA engineer turned PhD researcher, working at the intersection of RTL design and hardware security for cyber-physical systems. Two years of industry FPGA/RTL work (SystemVerilog, VHDL, Verilog; AXI, DMA, PS/PL into DDR; synthesis and timing closure) before the PhD. Current research develops hardware fingerprinting for physical-layer device authentication, identifying embedded devices from the analog imperfections in their digital switching signals, validated on production automotive ECUs. Open to Summer 2027 internships in RTL design, design verification, and FPGA/SoC engineering.",
+    "summary": "Lead FPGA engineer turned PhD researcher, working at the intersection of RTL design and hardware security for cyber-physical systems. Two years of industry FPGA/RTL work (SystemVerilog, VHDL, Verilog; AXI, DMA, PS/PL into DDR; synthesis and timing closure) before the PhD. Current research develops hardware fingerprinting for physical-layer device authentication, identifying embedded devices from the analog imperfections in their digital switching signals, validated on production automotive ECUs. Open to Summer 2027 internships in hardware security, FPGA and RTL design, hardware validation, and AI hardware.",
     "location": {
       "city": "Dearborn",
       "region": "Michigan",

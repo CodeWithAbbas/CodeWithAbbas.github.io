@@ -32,14 +32,51 @@ announcements:
   }
 </style>
 
-I am a PhD candidate and NSF-funded Graduate Student Research Assistant in the
-Department of Electrical and Computer Engineering at the
-[University of Michigan-Dearborn](https://umdearborn.edu), where I work in the
+I am an **FPGA and RTL engineer** and a PhD candidate working on **hardware security**.
+Before the PhD, I spent two years as Lead FPGA Engineer at [IntelliFPGA](https://www.intellifpga.com/about).
+I am now an NSF-funded Graduate Student Research Assistant in Electrical and Computer Engineering at the
+[University of Michigan-Dearborn](https://umdearborn.edu), in the
 Information Systems, Security, and Forensics (ISSF) Laboratory with
 [Prof. Hafiz Malik](https://umdearborn.edu/people-um-dearborn/hafiz-malik). I passed my PhD Qualifying Examination in November 2026.
 
-<p class="avail"><strong>Open to Summer 2027 internships</strong> in RTL design, design verification, and FPGA/SoC engineering. <a href="/assets/pdf/AbbasAli_CV.pdf">Resume (PDF)</a> &middot; <a href="/contact/">Contact</a></p>
+I received my BS in Electrical
+Engineering from the [University of Engineering and Technology, Peshawar](https://www.uetpeshawar.edu.pk/),
+graduating as a gold medalist.
+
+<p class="avail"><strong>Open to Summer 2027 internships</strong> in <a href="#hardware-security">hardware security</a>, <a href="#fpga-rtl">FPGA and RTL design</a>, <a href="#validation">hardware validation</a>, and <a href="#ai-hardware">AI hardware</a>. <a href="/assets/pdf/AbbasAli_CV.pdf">Resume (PDF)</a> &middot; <a href="/contact/">Contact</a></p>
 <style>.avail{border-left:3px solid var(--global-theme-color);padding:.45rem .9rem;margin:1rem 0 1.25rem;font-size:.95rem;color:var(--global-text-color)}.avail strong{color:var(--global-text-color)}</style>
+
+<section class="fit" aria-labelledby="fit-heading">
+  <h2 id="fit-heading">What are you hiring for?</h2>
+  <div class="fit-list">
+    <div class="fit-row" id="hardware-security">
+      <h3><a href="#hardware-security">Hardware security</a></h3>
+      <div><p>We identified eight embedded devices from their switching signals, including same-model pairs, with <b>99.5% real-time accuracy</b> under controlled mounting and 93.6% without it. I am first author. USENIX VehicleSec &rsquo;26, with <b>all three artifact badges</b>.</p>
+      <p class="fit-links"><a href="/projects/1_ids/">Project</a> &middot; <a href="https://www.usenix.org/conference/vehiclesec26/presentation/ali">Paper</a> &middot; <a href="https://zenodo.org/records/19666939">Artifact</a></p></div>
+    </div>
+    <div class="fit-row" id="fpga-rtl">
+      <h3><a href="#fpga-rtl">FPGA and RTL design</a></h3>
+      <div><p><b>Two years as Lead FPGA Engineer</b>: AXI, DMA, and PS/PL data paths on Zynq, and a migration to Stratix 10 SoC. First author of a journal paper on trading datapaths, with a MACD design <b>30x faster</b> than software.</p>
+      <p class="fit-links"><a href="/projects/3_hft/">Project</a> &middot; <a href="https://doi.org/10.1016/j.aej.2024.03.064">Paper</a> &middot; <a href="https://github.com/CodeWithAbbas/FYP_project">Code</a></p></div>
+    </div>
+    <div class="fit-row" id="validation">
+      <h3><a href="#validation">Validation and bring-up</a></h3>
+      <div><p>I brought up an <b>AD9467 ADC and AD9517 clock</b> path end to end, from configuration firmware to capture, DDR, and Ethernet. In the lab, we traced one board at 66.6% live accuracy to parasitic capacitance from the conductive table. Standoffs raised it to <b>98.0%</b>. Tools: ILA, ModelSim, Questa, PicoScope, Python.</p>
+      <p class="fit-links"><a href="https://www.usenix.org/conference/vehiclesec26/presentation/ali">Paper</a> &middot; <a href="/assets/pdf/AbbasAli_CV.pdf">Resume</a></p></div>
+    </div>
+    <div class="fit-row" id="ai-hardware">
+      <h3><a href="#ai-hardware">AI hardware</a></h3>
+      <div><p>In coursework, I took a CNN from PyTorch to an FPGA with <b>INT8 quantization</b>, Vitis HLS, and AXI. It reached 95.80% in software and <b>89% on hardware at 101 MHz</b>, with 55% of the LUTs. I also wrote pipelined MAC engines in VHDL for an MNIST network.</p>
+      <p class="fit-links"><a href="/projects/4_ml/#cnn-accelerator-on-pynq-z2">CNN accelerator</a> &middot; <a href="/projects/4_ml/#mnist-neural-network-in-rtl">MNIST RTL</a></p></div>
+    </div>
+    <div class="fit-row" id="signal-systems">
+      <h3><a href="#signal-systems">Signal and ADC systems</a></h3>
+      <div><p>I built <b>125 MS/s, 14-bit capture</b> on Red Pitaya, with feature extraction and inference on the board. On Zynq, I designed the capture RTL for a 16-bit AD9467 ADC with DMA into DDR (IEEE CSR 2025, second author). Accuracy stayed at <b>99.5% or higher from 40 MSPS up</b> across four board and probe swap tests.</p>
+      <p class="fit-links"><a href="/projects/2_ecu/">Project</a> &middot; <a href="https://doi.org/10.1109/CSR64739.2025.11130113">Paper</a></p></div>
+    </div>
+  </div>
+</section>
+<style>.fit{clear:both;margin:1.75rem 0 2rem}.fit h2{font-size:1.35rem;font-weight:600;margin:0 0 .6rem}.fit-row{display:grid;grid-template-columns:11.5rem 1fr;gap:.25rem 1.5rem;padding:.85rem .9rem;border-top:1px solid var(--global-divider-color);border-left:3px solid transparent;scroll-margin-top:5rem}.fit-row:last-child{border-bottom:1px solid var(--global-divider-color)}.fit-row:target{border-left-color:var(--global-theme-color);background:rgba(128,128,128,.12)}.fit-row h3{font-size:1.02rem;font-weight:600;line-height:1.35;margin:0}.fit-row h3 a{color:var(--global-theme-color)}.fit-row p{margin:0;font-size:.95rem;line-height:1.55;color:var(--global-text-color)}.fit-row .fit-links{margin-top:.3rem;font-size:.9rem}@media(max-width:640px){.fit-row{grid-template-columns:1fr;padding:.8rem .7rem}}</style>
 
 My research is on **securing cyber-physical systems at the hardware level**.
 Modern vehicles and connected devices contain dozens of embedded computers, and
@@ -52,11 +89,6 @@ Specifically, I work on:
 - **Hardware fingerprinting** — identifying devices by manufacturing variations unique to each chip
 - **FPGA-based intrusion detection** — detection that runs in real time, in the vehicle, rather than in the cloud
 - **Open-set authentication** — rejecting devices the system has never seen, not only telling known ones apart
-
-Before starting my PhD I spent two years as a **Lead FPGA Engineer** at [IntelliFPGA](https://www.intellifpga.com/about), building
-high-performance digital systems in production. I received my BS in Electrical
-Engineering from the [University of Engineering and Technology, Peshawar](https://www.uetpeshawar.edu.pk/),
-graduating as a gold medalist.
 
 <section class="ria" aria-labelledby="ria-heading">
   <header class="ria-head">
