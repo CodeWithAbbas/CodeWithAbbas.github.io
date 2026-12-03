@@ -24,7 +24,7 @@ I-type instruction formats. Functionally verified in simulation and timing-close
 | Synthesis on Zynq-7020 (xc7z020) | |
 |---|---|
 | LUTs | 207 / 53,200 (0.39%) |
-| Flip-flops | 132 / 106,400 (0.12%) |
+| Flip-flops | 135 / 106,400 (0.13%) |
 | I/O | 18 / 200 |
 | Maximum clock frequency | **143.0 MHz** |
 | Worst negative slack | +0.114 ns |
