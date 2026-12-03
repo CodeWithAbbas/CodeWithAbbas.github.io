@@ -43,40 +43,20 @@ I received my BS in Electrical
 Engineering from the [University of Engineering and Technology, Peshawar](https://www.uetpeshawar.edu.pk/),
 graduating as a gold medalist.
 
-<p class="avail"><strong>Open to Summer 2027 internships</strong> in <a href="#hardware-security">hardware security</a>, <a href="#fpga-rtl">FPGA and RTL design</a>, <a href="#validation">hardware validation</a>, and <a href="#ai-hardware">AI hardware</a>. <a href="/assets/pdf/AbbasAli_CV.pdf">Resume (PDF)</a> &middot; <a href="/contact/">Contact</a></p>
+<p class="avail"><strong>Open to Summer 2027 internships</strong> in <a href="/expertise/#hardware-security">hardware security</a>, <a href="/expertise/#fpga-rtl">FPGA and RTL design</a>, <a href="/expertise/#validation">hardware validation</a>, and <a href="/expertise/#ai-hardware">AI hardware</a>. <a href="/assets/pdf/AbbasAli_CV.pdf">Resume (PDF)</a> &middot; <a href="/contact/">Contact</a></p>
 <style>.avail{border-left:3px solid var(--global-theme-color);padding:.45rem .9rem;margin:1rem 0 1.25rem;font-size:.95rem;color:var(--global-text-color)}.avail strong{color:var(--global-text-color)}</style>
 
 <section class="fit" aria-labelledby="fit-heading">
-  <h2 id="fit-heading">What are you hiring for?</h2>
-  <div class="fit-list">
-    <div class="fit-row" id="hardware-security">
-      <h3><a href="#hardware-security">Hardware security</a></h3>
-      <div><p>We identified eight embedded devices from their switching signals, including same-model pairs, with <b>99.5% real-time accuracy</b> under controlled mounting and 93.6% without it. I am first author. USENIX VehicleSec &rsquo;26, with <b>all three artifact badges</b>.</p>
-      <p class="fit-links"><a href="/projects/1_ids/">Project</a> &middot; <a href="https://www.usenix.org/conference/vehiclesec26/presentation/ali">Paper</a> &middot; <a href="https://zenodo.org/records/19666939">Artifact</a></p></div>
-    </div>
-    <div class="fit-row" id="fpga-rtl">
-      <h3><a href="#fpga-rtl">FPGA and RTL design</a></h3>
-      <div><p><b>Two years as Lead FPGA Engineer</b>: AXI, DMA, and PS/PL data paths on Zynq, and a migration to Stratix 10 SoC. First author of a journal paper on trading datapaths, with a MACD design <b>30x faster</b> than software.</p>
-      <p class="fit-links"><a href="/projects/3_hft/">Project</a> &middot; <a href="https://doi.org/10.1016/j.aej.2024.03.064">Paper</a></p></div>
-    </div>
-    <div class="fit-row" id="validation">
-      <h3><a href="#validation">Validation and bring-up</a></h3>
-      <div><p>I brought up an <b>AD9467 ADC and AD9517 clock</b> path end to end, from configuration firmware to capture, DDR, and Ethernet. In the lab, we traced one board at 66.6% live accuracy to parasitic capacitance from the conductive table. Standoffs raised it to <b>98.0%</b>. Tools: ILA, ModelSim, Questa, PicoScope, Python.</p>
-      <p class="fit-links"><a href="https://www.usenix.org/conference/vehiclesec26/presentation/ali">Paper</a> &middot; <a href="/assets/pdf/AbbasAli_CV.pdf">Resume</a></p></div>
-    </div>
-    <div class="fit-row" id="ai-hardware">
-      <h3><a href="#ai-hardware">AI hardware</a></h3>
-      <div><p>I led a three-person course project that took a traffic sign CNN from PyTorch to a PYNQ-Z2 board with <b>Vitis HLS and AXI</b> at 100 MHz, using 16-bit fixed-point activations. It reached 95.80% on the full test set in software. On a balanced set of 100 images, <b>hardware matched software on every image</b> (89%).</p>
-      <p class="fit-links"><a href="/projects/4_ml/#cnn-accelerator-on-pynq-z2">CNN accelerator</a></p></div>
-    </div>
-    <div class="fit-row" id="signal-systems">
-      <h3><a href="#signal-systems">Signal and ADC systems</a></h3>
-      <div><p>I built <b>125 MS/s, 14-bit capture</b> on Red Pitaya, with feature extraction and inference on the board. On Zynq, I designed the capture RTL for a 16-bit AD9467 ADC with DMA into DDR (IEEE CSR 2025, second author). Accuracy stayed at <b>99.5% or higher from 40 MSPS up</b> across four board and probe swap tests.</p>
-      <p class="fit-links"><a href="/projects/2_ecu/">Project</a> &middot; <a href="https://doi.org/10.1109/CSR64739.2025.11130113">Paper</a></p></div>
-    </div>
-  </div>
+  <h2 id="fit-heading">Areas of expertise <a href="/expertise/">Details</a></h2>
+  <ul class="fit-list">
+    <li id="hardware-security"><a href="/expertise/#hardware-security">Hardware security</a><span>Device fingerprinting, first author at USENIX VehicleSec &rsquo;26</span></li>
+    <li id="fpga-rtl"><a href="/expertise/#fpga-rtl">FPGA and RTL design</a><span>Lead FPGA Engineer at IntelliFPGA for two years</span></li>
+    <li id="validation"><a href="/expertise/#validation">Validation and bring-up</a><span>ADC and clock bring-up, ILA debug, lab root cause</span></li>
+    <li id="ai-hardware"><a href="/expertise/#ai-hardware">AI hardware</a><span>CNN from PyTorch to FPGA with Vitis HLS, project lead</span></li>
+    <li id="signal-systems"><a href="/expertise/#signal-systems">Signal and ADC systems</a><span>125 MS/s capture with inference on the board</span></li>
+  </ul>
 </section>
-<style>.fit{clear:both;margin:1.75rem 0 2rem}.fit h2{font-size:1.35rem;font-weight:600;margin:0 0 .6rem}.fit-row{display:grid;grid-template-columns:11.5rem 1fr;gap:.25rem 1.5rem;padding:.85rem .9rem;border-top:1px solid var(--global-divider-color);border-left:3px solid transparent;scroll-margin-top:5rem}.fit-row:last-child{border-bottom:1px solid var(--global-divider-color)}.fit-row:target{border-left-color:var(--global-theme-color);background:rgba(128,128,128,.12)}.fit-row h3{font-size:1.02rem;font-weight:600;line-height:1.35;margin:0}.fit-row h3 a{color:var(--global-theme-color)}.fit-row p{margin:0;font-size:.95rem;line-height:1.55;color:var(--global-text-color)}.fit-row .fit-links{margin-top:.3rem;font-size:.9rem}@media(max-width:640px){.fit-row{grid-template-columns:1fr;padding:.8rem .7rem}}</style>
+<style>.fit{display:flow-root;margin:0 0 1.5rem}.fit h2{font-size:1.05rem;font-weight:600;margin:0 0 .35rem}.fit h2 a{font-size:.85rem;font-weight:400;margin-left:.5rem}.fit .fit-list{list-style:none;margin:0;padding:0}.fit-list li{display:grid;grid-template-columns:10.75rem 1fr;gap:.1rem .9rem;align-items:baseline;margin:0;padding:.2rem .5rem;border-top:1px solid var(--global-divider-color);border-left:3px solid transparent;font-size:.9rem;line-height:1.45;scroll-margin-top:5rem}.fit-list li:last-child{border-bottom:1px solid var(--global-divider-color)}.fit-list li a{font-weight:600;color:var(--global-theme-color)}.fit-list li span{color:var(--global-text-color)}.fit-list li:target{border-left-color:var(--global-theme-color);background:rgba(128,128,128,.12)}@media(max-width:640px){.fit-list li{grid-template-columns:1fr;padding:.35rem .5rem}}</style>
 
 My research is on **securing cyber-physical systems at the hardware level**.
 Modern vehicles and connected devices contain dozens of embedded computers, and
