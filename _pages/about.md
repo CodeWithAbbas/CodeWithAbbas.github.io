@@ -66,8 +66,8 @@ graduating as a gold medalist.
     </div>
     <div class="fit-row" id="ai-hardware">
       <h3><a href="#ai-hardware">AI hardware</a></h3>
-      <div><p>In coursework, I took a CNN from PyTorch to an FPGA with <b>INT8 quantization</b>, Vitis HLS, and AXI. It reached 95.80% in software and <b>89% on hardware at 101 MHz</b>, with 55% of the LUTs. I also wrote pipelined MAC engines in VHDL for an MNIST network.</p>
-      <p class="fit-links"><a href="/projects/4_ml/#cnn-accelerator-on-pynq-z2">CNN accelerator</a> &middot; <a href="/projects/4_ml/#mnist-neural-network-in-rtl">MNIST RTL</a></p></div>
+      <div><p>I led a three-person course project that took a traffic sign CNN from PyTorch to a PYNQ-Z2 board with <b>Vitis HLS and AXI</b> at 100 MHz, using 16-bit fixed-point activations. It reached 95.80% on the full test set in software. On a balanced set of 100 images, <b>hardware matched software on every image</b> (89%).</p>
+      <p class="fit-links"><a href="/projects/4_ml/#cnn-accelerator-on-pynq-z2">CNN accelerator</a></p></div>
     </div>
     <div class="fit-row" id="signal-systems">
       <h3><a href="#signal-systems">Signal and ADC systems</a></h3>

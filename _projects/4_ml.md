@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Hardware Design Projects
-description: A 16-bit CPU, a CNN accelerator and a neural-network RTL core on Zynq
+description: A 16-bit CPU and a CNN accelerator on Zynq
 img: assets/img/projects/cpu_waveform.png
 importance: 4
 category: systems
 ---
 
-**My role** — individual coursework: each design below is my own RTL, verification
-and implementation, end to end.
+**My role** — team coursework. The CPU was done with one teammate. The CNN accelerator
+was done with two teammates, and I was the project lead.
 
 #### 16-bit single-cycle CPU in VHDL
 
@@ -35,16 +35,12 @@ I-type instruction formats. Functionally verified in simulation and timing-close
 
 #### CNN accelerator on PYNQ-Z2
 
-Hardware/software co-design taken end to end: PyTorch training (**95.80% accuracy**
-on the 43-class GTSRB dataset), Vitis HLS synthesis, INT8 quantization and AXI
-deployment. **89% hardware accuracy at 101 MHz** using 55% of available LUTs.
+We trained a 43-class traffic sign CNN in PyTorch (**95.80%** on the GTSRB test set), built
+the accelerator in Vitis HLS, and deployed it on the board over AXI at 100 MHz. Activations
+are 16-bit fixed point. Weights are floating point and stay in DDR. On a balanced set of
+100 images, **hardware matched software on every image**, with 89% accuracy. The full
+system uses 62% of the LUTs.
 **Tools** — PyTorch, Vitis HLS, Vivado, PYNQ. *(ECE 554)*
-
-#### MNIST neural network in RTL
-
-Pipelined MAC engines in VHDL for a fully-connected network. Fixed-point weights
-held in BRAM, deployed on Zynq-7020 over AXI-Stream with ARM DMA.
-**Tools** — VHDL, Vivado, AXI-Stream, ARM DMA. *(ECE 5752)*
 
 ---
 
