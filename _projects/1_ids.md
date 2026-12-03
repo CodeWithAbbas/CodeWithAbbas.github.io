@@ -17,8 +17,8 @@ copied along with the firmware.
 
 **Results**
 
-- **99.5% real-time accuracy** across 8 devices and 4 hardware types, including
-  same-model clone pairs
+- **99.5% real-time accuracy under controlled mounting** (93.6% without it) across
+  8 devices and 4 hardware types, including same-model clone pairs
 - Validated on **9 electrically identical production GCM 048 ECUs** from New Eagle
 - **13 capture sessions over several weeks** — a fingerprint that holds only
   within a single sitting cannot be deployed
@@ -29,7 +29,7 @@ Acquisition and inference happen on the board itself, with no host PC at any ECU
 125 MS/s DMA capture on a Red Pitaya STEMlab to resolve sub-microsecond switching
 edges, feature extraction from raw waveforms, and ARM32 Docker inference.
 
-**My role** — lead author and sole implementer: signal acquisition design, the
+**My role** — first author: signal acquisition design, the
 feature pipeline, the on-device inference path, and the multi-week ECU study.
 Supervised by Prof. Hafiz Malik.
 

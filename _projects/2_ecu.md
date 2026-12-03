@@ -35,5 +35,5 @@ AD9467-FMC, ILA for on-silicon debug.
 
 Currently extending beyond automotive ECUs to drones, robotic arms, GPUs, battery
 management systems and hardware-in-the-loop test stations — testing whether one
-physical mechanism, manufacturing variation in switching behaviour, holds across
+physical mechanism, manufacturing variation in switching behavior, holds across
 every class of embedded device.

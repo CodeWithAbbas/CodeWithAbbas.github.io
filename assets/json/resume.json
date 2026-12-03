@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Abbas Ali",
-    "label": "PhD Student, Electrical and Computer Engineering",
+    "label": "PhD Candidate, Electrical and Computer Engineering",
     "image": "",
     "email": "mrabbas@umich.edu",
     "url": "https://codewithabbas.github.io",
@@ -46,7 +46,7 @@
       "highlights": [
         "Hardware fingerprinting for physical-layer authentication of embedded devices",
         "FPGA-based real-time intrusion detection for automotive and IoT systems",
-        "Electromagnetic and power side-channel analysis for tamper and counterfeit detection"
+        "Open-set device authentication and real-time inference on embedded hardware"
       ]
     },
     {
@@ -256,7 +256,7 @@
       "keywords": [
         "Device fingerprinting",
         "Side-channel analysis",
-        "Counterfeit and tamper detection"
+        "Counterfeit and substituted device detection"
       ]
     },
     {

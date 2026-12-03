@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  PhD Student, <a href="https://umdearborn.edu/cecs/departments/electrical-and-computer-engineering">Electrical and Computer Engineering</a> ·
+  PhD Candidate, <a href="https://umdearborn.edu/cecs/departments/electrical-and-computer-engineering">Electrical and Computer Engineering</a> ·
   University of Michigan-Dearborn
 
 profile:
@@ -32,14 +32,14 @@ announcements:
   }
 </style>
 
-I am a PhD student and NSF-funded Graduate Student Research Assistant in the
+I am a PhD candidate and NSF-funded Graduate Student Research Assistant in the
 Department of Electrical and Computer Engineering at the
 [University of Michigan-Dearborn](https://umdearborn.edu), where I work in the
 Information Systems, Security, and Forensics (ISSF) Laboratory with
 [Prof. Hafiz Malik](https://umdearborn.edu/people-um-dearborn/hafiz-malik). I passed my PhD Qualifying Examination in November 2026.
 
 <p class="avail"><strong>Open to Summer 2027 internships</strong> in RTL design, design verification, and FPGA/SoC engineering. <a href="/assets/pdf/AbbasAli_CV.pdf">Resume (PDF)</a> &middot; <a href="/contact/">Contact</a></p>
-<style>.avail{border-left:3px solid var(--global-theme-color);padding:.45rem .9rem;margin:1rem 0 1.25rem;font-size:.95rem;color:var(--global-text-color-light,#828282)}.avail strong{color:var(--global-text-color)}</style>
+<style>.avail{border-left:3px solid var(--global-theme-color);padding:.45rem .9rem;margin:1rem 0 1.25rem;font-size:.95rem;color:var(--global-text-color)}.avail strong{color:var(--global-text-color)}</style>
 
 My research is on **securing cyber-physical systems at the hardware level**.
 Modern vehicles and connected devices contain dozens of embedded computers, and
@@ -51,7 +51,7 @@ Specifically, I work on:
 
 - **Hardware fingerprinting** — identifying devices by manufacturing variations unique to each chip
 - **FPGA-based intrusion detection** — detection that runs in real time, in the vehicle, rather than in the cloud
-- **Side-channel analysis** — using electromagnetic and power measurements to detect tampering and counterfeit components
+- **Open-set authentication** — rejecting devices the system has never seen, not only telling known ones apart
 
 Before starting my PhD I spent two years as a **Lead FPGA Engineer**, building
 high-performance digital systems in production. I received my BS in Electrical
@@ -62,7 +62,7 @@ graduating as a gold medalist.
   <header class="ria-head">
     <p class="ria-eyebrow"><span class="ria-dot"></span>Research in Action</p>
     <h2 id="ria-heading">Built, tested, demonstrated &mdash; and still running</h2>
-    <p class="ria-lede">Every result below exists in hardware. A device does not need to announce what it is. Manufacturing leaves every chip with slightly different switching behaviour &mdash; overshoot, ringing, settling time. An attacker can copy firmware, a serial number, or a message. They cannot copy physics.</p>
+    <p class="ria-lede">A device does not need to announce what it is. Manufacturing leaves every chip with slightly different switching behavior: overshoot, ringing, settling time. Copying firmware, a serial number, or a message does not copy those differences.</p>
     <svg class="ria-wave" viewBox="0 0 900 90" preserveAspectRatio="none" aria-hidden="true" focusable="false">
       <path class="ria-wave-path" d="M0,62 L110,62 L118,16 L126,44 L132,26 L138,36 L144,30 L150,32 L240,32 L248,74 L256,50 L262,66 L268,58 L274,60 L370,60 L378,14 L386,42 L392,24 L398,34 L404,30 L500,30 L508,72 L516,48 L522,64 L528,56 L534,60 L630,60 L638,16 L646,44 L652,26 L658,36 L664,31 L760,31 L768,73 L776,49 L782,65 L788,57 L794,60 L900,60" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
     </svg>
@@ -99,7 +99,7 @@ graduating as a gold medalist.
       <div class="ria-body">
         <span class="ria-step">SmartSP &rsquo;26 &middot; the talk</span>
         <h3>Real-Time Authentication of Embedded Hardware</h3>
-        <p>Presented in the CPS &amp; IoT Authentication and Resilience session. The method authenticates embedded devices from the residual of their steady-state output voltage &mdash; and rejects devices it has never seen.</p>
+        <p>Presented in the CPS &amp; IoT Authentication and Resilience session. The method authenticates embedded devices from the residual of their steady-state output voltage. In real time it identified 96.7% of enrolled captures correctly and accepted no intruder. I am second author.</p>
         <p class="ria-stat"><b>0%</b> false accepts and rejects over 266 real-time decisions &mdash; median 0.83&nbsp;s</p>
         <a class="ria-link" href="https://smartsp.eai-conferences.org/2026/final-program/">Conference program</a>
       </div>

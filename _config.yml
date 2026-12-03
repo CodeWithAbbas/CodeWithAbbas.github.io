@@ -9,13 +9,12 @@ last_name: Ali
 contact_note: >
   Email is the best way to reach me.
 description: >
-  Abbas Ali - PhD student in Electrical and Computer Engineering at the University of
+  Abbas Ali - PhD candidate in Electrical and Computer Engineering at the University of
   Michigan-Dearborn. RTL design, design verification and FPGA/SoC engineering; hardware
   security and physical-layer fingerprinting of embedded devices.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
 keywords: Abbas Ali, FPGA, RTL design, SystemVerilog, VHDL, Verilog, design verification, Zynq SoC, AXI, DMA, timing closure, hardware security, device fingerprinting, side-channel analysis, automotive security, ECU security, cyber-physical systems
 lang: en
 icon: 🔐
@@ -175,17 +174,7 @@ disqus_shortname: al-folio # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-    categories: [external-posts]
-    tags: [medium]
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
-    categories: [external-posts]
-    tags: [google]
+external_sources: []
 
 # -----------------------------------------------------------------------------
 # Newsletter

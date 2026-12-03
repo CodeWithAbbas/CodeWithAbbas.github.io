@@ -17,8 +17,8 @@ file, 16-entry instruction memory, program counter and control unit, with R-type
 I-type instruction formats. Functionally verified in simulation and timing-closed.
 
 <figure>
-  <img src="/assets/img/projects/cpu_waveform.png" alt="Vivado behavioural simulation of the CPU: clock, program counter, fetched instruction, decoded opcode and register addresses, ALU result and register-file contents" style="width:100%;border-radius:8px">
-  <figcaption>Behavioural simulation: instruction fetch, decode fields, control signals and ALU result across the first seven instructions.</figcaption>
+  <img src="/assets/img/projects/cpu_waveform.png" alt="Vivado behavioral simulation of the CPU: clock, program counter, fetched instruction, decoded opcode and register addresses, ALU result and register-file contents" style="width:100%;border-radius:8px">
+  <figcaption>Behavioral simulation: instruction fetch, decode fields, control signals and ALU result across the first seven instructions.</figcaption>
 </figure>
 
 | Synthesis on Zynq-7020 (xc7z020) | |
@@ -30,13 +30,13 @@ I-type instruction formats. Functionally verified in simulation and timing-close
 | Worst negative slack | +0.114 ns |
 | Worst hold slack | +0.355 ns |
 
-**Tools** — VHDL, Vivado synthesis and implementation, behavioural simulation.
+**Tools** — VHDL, Vivado synthesis and implementation, behavioral simulation.
 [code](https://github.com/CodeWithAbbas/Comp_Arch_Project) *(ECE 575)*
 
 #### CNN accelerator on PYNQ-Z2
 
 Hardware/software co-design taken end to end: PyTorch training (**95.80% accuracy**
-on the 43-class GTSRB dataset), Vitis HLS synthesis, INT8 quantisation and AXI
+on the 43-class GTSRB dataset), Vitis HLS synthesis, INT8 quantization and AXI
 deployment. **89% hardware accuracy at 101 MHz** using 55% of available LUTs.
 **Tools** — PyTorch, Vitis HLS, Vivado, PYNQ. *(ECE 554)*
 
