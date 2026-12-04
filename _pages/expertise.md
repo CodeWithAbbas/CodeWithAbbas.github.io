@@ -25,7 +25,7 @@ nav_order: 1
 <li>Optimized MACD, RSI, and Aroon trading datapaths on Zynq. The six MACD dividers became multiply and shift logic, and pipelining gave a <b>30x MACD speedup</b> over software. First author, Alexandria Engineering Journal, 2024.</li>
 <li>Synthesis and timing closure, with verification in ModelSim and Questa.</li>
 </ul>
-<p class="xp-links"><a href="/projects/3_hft/">Project</a> &middot; <a href="https://doi.org/10.1016/j.aej.2024.03.064">Paper</a> &middot; <a href="https://www.intellifpga.com/about">IntelliFPGA</a></p></div>
+<p class="xp-links"><a href="/projects/3_hft/">Project</a> &middot; <a href="https://doi.org/10.1016/j.aej.2024.03.064">Paper</a></p></div>
 </section>
 <section class="xp-row" id="validation">
 <header><h2>Validation and bring-up</h2><p>IntelliFPGA and graduate research</p></header>
