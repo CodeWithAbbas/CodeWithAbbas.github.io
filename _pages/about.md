@@ -33,7 +33,7 @@ announcements:
 </style>
 
 I am an **FPGA and RTL engineer** and a PhD candidate working on **hardware security**.
-Before the PhD, I spent two years as Lead FPGA Engineer at [IntelliFPGA](https://www.intellifpga.com/about).
+Before the PhD, I spent two years as Lead FPGA Engineer at IntelliFPGA.
 I am now an NSF-funded Graduate Student Research Assistant in Electrical and Computer Engineering at the
 [University of Michigan-Dearborn](https://umdearborn.edu), in the
 Information Systems, Security, and Forensics (ISSF) Laboratory with
